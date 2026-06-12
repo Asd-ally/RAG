@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+venv/
+chroma_db/
+.env
+*.pyc
+.pytest_cache/
+.codex/
+.claude/
+cache/
+chroma_test/
+conversations/
+*.log
+*.sqlite3
+*.db
+*.krc
+data/.upload_*
